@@ -417,7 +417,7 @@ ISC License - See LICENSE file for details
 
 ## Author
 
-Vedansh Kapoor
+Sanyam Garg
 
 ## Acknowledgments
 
